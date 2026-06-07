@@ -2,20 +2,20 @@
 
 Bienvenido a este repositorio de ejemplo.
 
-## Descripcion
+## Descripción
 
-Este proyecto es una coleccion de utilidades sencillas para aprender a usar Git y GitHub.
+Este proyecto es una colección de utilidades sencillas para aprender a usar Git y GitHub.
 
-## Caracteristicas
+## Características
 
-- Facil de usar
+- Fácil de usar
 - Bien documentado
-- Codigo limpio
+- Código limpio
 
-## Como empezar
+## Cómo empezar
 
 1. Clona el repositorio
-2. Sigue la documentacion
+2. Sigue la documentación
 3. ¡Contribuye!
 
 ## Licencia
